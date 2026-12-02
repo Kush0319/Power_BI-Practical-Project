@@ -5,10 +5,6 @@
   <strong>An interactive Power BI dashboard for exploring student academic performance, attendance, and behaviour.</strong>
 </p>
 
-<p align="center">
-  <img src="Outputs/Academic%20View.png" alt="Academic View" width="900">
-</p>
-
 ## 📌 Project Overview
 
 The **Student Performance Dashboard** is a Power BI practical-exam project that brings student, attendance, scores, and behaviour data into one report.
